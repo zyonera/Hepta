@@ -1,0 +1,148 @@
+================================================================================
+  HEPTA DCF ANALYZER - QUICK START GUIDE
+================================================================================
+
+🚀 FASTEST WAY TO ANALYZE A STOCK
+================================================================================
+
+1. Install the required package:
+
+   pip install aiohttp
+
+2. Run the quick start script:
+
+   # Analyze NVIDIA (default)
+   python quick_start.py
+
+   # Analyze any other stock
+   python quick_start.py AAPL     # Apple
+   python quick_start.py MSFT     # Microsoft
+   python quick_start.py TSLA     # Tesla
+   python quick_start.py GOOGL    # Google
+   python quick_start.py AMZN     # Amazon
+
+3. That's it! The script will:
+   ✓ Fetch financial data from Alpha Vantage
+   ✓ Calculate DCF valuation
+   ✓ Show you intrinsic value vs current price
+   ✓ Give you a BUY/SELL/HOLD recommendation
+   ✓ Export a professional Excel file with LIVE FORMULAS!
+
+
+📝 EXAMPLE OUTPUT
+================================================================================
+
+When you run: python quick_start.py NVDA
+
+You'll see:
+
+  DCF VALUATION ANALYSIS - NVDA
+
+  📊 Step 1: Fetching financial data...
+  📈 Step 2: Extracting financial metrics...
+  💰 Step 3: Running DCF valuation...
+
+  VALUATION RESULTS
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Current Market Price:     $145.32
+  Intrinsic Value:          $168.50
+  Upside/Downside:          +15.94%
+
+  RECOMMENDATION:           BUY ✓
+
+
+⚙️ CUSTOMIZATION
+================================================================================
+
+Want to change the assumptions? Edit these in quick_start.py:
+
+  risk_free_rate = 0.045          # 4.5% (10-year Treasury)
+  market_return = 0.10            # 10% market return
+  tax_rate = 0.21                 # 21% corporate tax
+  terminal_growth = 0.025         # 2.5% perpetual growth
+  forecast_years = 5              # 5-year projection
+
+
+🔑 API KEY
+================================================================================
+
+Your API key is already set in the script:
+  ctx7sk-1f25758e-907e-4efb-8a22-0bdfa08ce35e
+
+If you need a new one, get it free at:
+  https://www.alphavantage.co/support/#api-key
+
+Then update line 14 in quick_start.py:
+  ALPHA_VANTAGE_KEY = "your_new_key_here"
+
+
+⚠️ TROUBLESHOOTING
+================================================================================
+
+ERROR: "No module named 'aiohttp'"
+  → Run: pip install aiohttp
+
+ERROR: "API limit reached"
+  → Alpha Vantage free tier: 25 requests/day, 5/minute
+  → Wait a bit or get a premium key
+
+ERROR: "Could not fetch data for [TICKER]"
+  → Check the ticker symbol is correct
+  → Make sure you have internet connection
+
+
+🎯 WHAT STOCKS TO ANALYZE?
+================================================================================
+
+Best for DCF analysis:
+  ✓ Established companies with consistent cash flows
+  ✓ Tech: AAPL, MSFT, GOOGL, NVDA, META
+  ✓ Finance: JPM, BAC, V, MA
+  ✓ Consumer: WMT, COST, HD, MCD
+  ✓ Healthcare: JNJ, UNH, PFE, ABBV
+
+NOT ideal for DCF:
+  ✗ Startups with no revenue
+  ✗ Highly cyclical commodities
+  ✗ Companies with negative cash flow
+
+
+📊 UNDERSTANDING THE RESULTS
+================================================================================
+
+Upside/Downside Percentage:
+  +20% or more  → STRONG BUY 🚀   (significantly undervalued)
+  +10% to +20%  → BUY ✓           (moderately undervalued)
+  -10% to +10%  → HOLD ≈          (fairly valued)
+  -20% to -10%  → SELL ✗          (moderately overvalued)
+  -20% or less  → STRONG SELL ⚠   (significantly overvalued)
+
+Remember: This is just one valuation method! Always:
+  • Compare with other valuation methods (P/E, EV/EBITDA)
+  • Read company financials and earnings reports
+  • Understand the business and industry
+  • Consider macroeconomic factors
+  • Never invest more than you can afford to lose
+
+
+🔬 ADVANCED USAGE
+================================================================================
+
+For more features (Google Sheets export, Excel export, etc.):
+
+  python -m src.main NVDA
+
+This uses the full DCF analysis framework with all exporters.
+
+
+💡 NEED HELP?
+================================================================================
+
+1. Check the main README.md for detailed documentation
+2. Look at PROJECT_SUMMARY.md for architecture details
+3. Review the example outputs above
+
+Happy investing! 📈
+
+================================================================================

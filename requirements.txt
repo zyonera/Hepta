@@ -1,0 +1,19 @@
+# Core dependencies
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+pandas>=2.1.0
+
+# Excel export
+openpyxl>=3.1.2
+
+# Google Sheets export (optional)
+google-auth>=2.25.0
+google-api-python-client>=2.110.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# Development dependencies (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.1.0

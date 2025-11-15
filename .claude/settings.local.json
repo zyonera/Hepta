@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(tree:*)",
+      "Bash(/c/Users/borgg/Desktop/Hepta/src/analysis/__init__.py)",
+      "Bash(python:*)",
+      "Bash(pip install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
